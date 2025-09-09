@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Idle Vlogger</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loading-screen">
+    <h1>Idle Vlogger</h1>
+    <p>Loading...</p>
+  </div>
+
+  <div id="game" class="hidden">
+    <header>
+      <h2 id="game-title">Idle Vlogger</h2>
+      <div id="user-controls">
+        <button id="toggle-sound">🔊</button>
+        <button id="change-lang">🌐</button>
+      </div>
+    </header>
+
+    <main>
+      <div id="character-area">
+        <img id="character" src="images/char_1.png" alt="Character">
+        <p id="message"></p>
+      </div>
+
+      <div id="stats">
+        <p>💰 <span id="coins">0</span></p>
+        <p>👀 <span id="views">0</span></p>
+        <p>👥 <span id="subs">0</span></p>
+      </div>
+
+      <button id="click-btn">🎥 Record Video</button>
+
+      <div id="reward-box" class="hidden">🎁 Reward Available!</div>
+    </main>
+
+    <footer>
+      <button class="tab-btn" data-tab="upgrades">Upgrades</button>
+      <button class="tab-btn" data-tab="missions">Missions</button>
+      <button class="tab-btn" data-tab="achievements">Achievements</button>
+    </footer>
+
+    <div id="panel" class="hidden">
+      <button id="close-panel">❌</button>
+      <div id="panel-content"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

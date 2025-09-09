@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+.hidden { display: none; }
+#loading-screen {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: linear-gradient(135deg, #222, #000);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+#character-area img {
+  width: 200px;
+  transition: transform 0.3s ease;
+}
+#character-area img:active { transform: scale(0.9); }
+#stats { margin-top: 10px; }
+footer {
+  position: fixed; bottom: 0; left: 0; right: 0;
+  display: flex; justify-content: space-around;
+  background: #222; padding: 10px;
+}
+#reward-box {
+  background: gold; color: black;
+  padding: 10px; border-radius: 10px;
+  animation: blink 1s infinite;
+  margin-top: 10px;
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
